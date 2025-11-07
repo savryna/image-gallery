@@ -8,6 +8,6 @@
 
 > Приложение для просмотра и поиска изображений, созданное в рамках учебного проекта **JS30 #2.2 Audio Player** от Rolling Scopes School.
 
-🖼️ [Демо проекта]([https://savryna.github.io/audio-player/audio-player/](https://savryna.github.io/image-gallery/image-gallery/))  
-📄 [Описание задания](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/js30%23/js30-5.md)
+🖼️ [Демо проекта](https://savryna.github.io/image-gallery/image-gallery/)
 
+📄 [Описание задания](https://github.com/rolling-scopes-school/tasks/blob/master/tasks/js30%23/js30-5.md)
